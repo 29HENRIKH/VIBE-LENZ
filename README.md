@@ -10,32 +10,25 @@ helping you catch the *vibe* behind your words, posts, or audience feedback 💬
 
 ---
 
-## 🌈 Features
+ Features
 
-- 🧠 **Smart NLP model** — analyzes real-world text sentiment  
-- 💬 **Single or batch input** — predict one comment or upload many  
-- 🎨 **Emoji + color-coded results** — makes understanding vibes easy  
-- ⚡ **Confidence scores** — see how sure the model is  
-- 📁 **Downloadable CSV results** — keep your data neatly organized  
+-  **Smart NLP model** — analyzes real-world text sentiment  
+-  **Single or batch input** — predict one comment or upload many  
+-  **Emoji + color-coded results** — makes understanding vibes easy  
+-  **Downloadable CSV results** — keep your data neatly organized  
 
 ---
 
-## 🧰 Tech Stack
+##  Tech Stack
 
 | Tool | Purpose |
 |------|----------|
-| 🐍 Python | Core language |
-| 🎈 Streamlit | Frontend web framework |
-| 🤖 scikit-learn | Model training |
-| 🧹 pandas | Data handling |
-| 🔤 pickle | Model storage |
-| 💻 Google Colab | Training & deployment test environment |
+|  Python | Core language |
+|  Streamlit | Frontend web framework |
+|  scikit-learn | Model training |
+|  pandas | Data handling |
+|  pickle | Model storage |
+|  Google Colab | Training & deployment test environment |
 
 ---
 
-## 🚀 Getting Started
-
-### 1️⃣ Clone the repository
-```bash
-git clone https://github.com/yourusername/vibecheck-ai.git
-cd vibecheck-ai
